@@ -1,0 +1,133 @@
+body {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    border-bottom: 4px solid rgb(4, 49, 4);
+}
+
+.overline {
+    font-family: "Work Sans", sans-serif;
+    color: rgb(4, 49, 4);
+    font-size: .875em;
+    font-weight: 700;
+    margin: 10px 0 12px 0;
+}
+
+h1 {
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-size: 3em;
+    font-weight: 400;
+    font-style: italic;
+    text-transform: uppercase;
+    margin: 30px 0 30px 0;
+}
+
+.img-caption {
+    font-family: "Work Sans", sans-serif;
+    color: white;
+    text-align: center;
+    font-size: .875em;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 15px 0 15px 0;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+}
+
+main {
+    font-family: "Work Sans", sans-serif;
+    color: white;
+    flex: 1;
+}
+
+.article-container {
+    width: 55%;
+    max-width: none;
+    padding: 0 12px 0 12px;
+}
+
+.intro-section {
+    padding: 35px 0 0 0;
+}
+
+.intro-section .lead {
+    font-family: "Work Sans", sans-serif;
+    font-size: 1.25em;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.intro-section p {
+    font-family: "Work Sans", sans-serif;
+    font-size: .875em;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 767px) {
+    .article-container {
+        width: 95%;
+    }
+}
+
+.planning-section {
+    padding: 25px 0 0 0;
+}
+
+.planning-section h2 {
+    font-family: "Work Sans", sans-serif;
+    font-size: 1.75em;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.planning-section p {
+    font-family: "Work Sans", sans-serif;
+    font-size: .875em;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.data-img {
+    display: block;
+    margin: 20px auto;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.video-container iframe {
+    max-width: 100%;
+}
+
+footer {
+    background-color: #153b31;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: auto;
+    width: 100%;
+}
+
+footer p {
+    color: white;
+    text-decoration: underline;
+    font-family: "Work Sans", sans-serif;
+    font-size: .875em;
+    margin-top: 8px;
+}

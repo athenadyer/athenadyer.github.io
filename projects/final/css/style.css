@@ -50,9 +50,7 @@ main {
 }
 
 .article-container {
-    width: 55%;
-    max-width: none;
-    padding: 0 12px 0 12px;
+    padding: 0 12px;
 }
 
 .intro-section {
@@ -75,21 +73,39 @@ main {
     margin-bottom: 18px;
 }
 
-@media (max-width: 767px) {
-    .article-container {
-        width: 95%;
-    }
-}
-
 .planning-section {
     padding: 25px 0 0 0;
 }
 
-.planning-section h2 {
-    font-family: "Work Sans", sans-serif;
-    font-size: 1.75em;
-    font-weight: 500;
-    margin-bottom: 18px;
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.video-container iframe {
+    max-width: 100%;
+}
+
+@media (max-width: 767px) {
+
+    h1 {
+        font-size: 2em;
+        margin: 20px 10px 20px 10px;
+    }
+
+    .article-container {
+        font-size: 1em;
+    }
+
+    .img-caption {
+        font-size: .75em;
+        padding: 10px;
+    }
+
+    .video-container {
+        margin: 15px;
+    }
 }
 
 .planning-section p {
@@ -105,14 +121,13 @@ main {
     margin: 20px auto;
 }
 
-.video-container {
-    display: flex;
-    justify-content: center;
-    margin: 20px 0;
-}
-
-.video-container iframe {
-    max-width: 100%;
+.biggest-section p,
+.different-section p {
+    font-family: "Work Sans", sans-serif;
+    font-size: .875em;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 18px;
 }
 
 footer {
@@ -126,8 +141,12 @@ footer {
 
 footer p {
     color: white;
-    text-decoration: underline;
     font-family: "Work Sans", sans-serif;
     font-size: .875em;
-    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
 }
